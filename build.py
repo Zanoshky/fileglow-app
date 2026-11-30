@@ -93,6 +93,7 @@ page("index.html", "Home", "The user guide for Fileglow, the private and reliabl
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
     <p class="lede">A file manager built on privacy first, then reliability, then simplicity. No ads, no account, no tracking, and it never writes over your files. Free, with one optional Pro payment for the power tools. On phones and tablets.</p>
+    <p><strong>New in 1.34:</strong> Even spacing on every screen: cards, labels and keys sit the same distance apart everywhere.</p>
     <p><strong>New in 1.33:</strong> a Tools tab in the bar with duplicates, similar photos, sorting photos, mirrors, and two tiles and workspaces on one page, each with its count (without Pro only the plain count shows). Hints above the files show what a folder can tidy, with a switch in Settings, Files. A fuller Sort and view sheet with Date taken, Added and Length, the Gallery view, and groups by day, month, kind or first letter. Workspace tabs, and Copy, Move, Swap or Close between two tiles. On tablets the Tools cards sit in two or three columns.</p>
     <p><strong>New in 1.31:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.30:</strong> Page titles are smaller, so more of each page fits on the screen.</p>
