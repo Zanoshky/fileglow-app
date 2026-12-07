@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the guide pages in docs/ from the bodies below. Run after any edit and commit docs/. Fails on any dash.
 
-The look is the Zanoshky Standard, the same as fileglow.zanoski.com: docs/tokens.css is a copy of the house
+The look is the Zanoshky Standard, the same as the Fileglow app: docs/tokens.css is a copy of the house
 tokens (never edit it here), docs/style.css the guide's own parts. Both are inlined into every page so no
 stylesheet holds up the first paint. Every screenshot in docs/img is a real capture of the app."""
 import re
@@ -10,7 +10,6 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/fileglow-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.fileglow&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dfileglow-2026-11"
-SITE = "https://fileglow.zanoski.com"
 MAIL = "support@zanoski.com"
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
 
@@ -35,8 +34,8 @@ def page(name, title, desc, body):
             raise SystemExit(f"{name}: dash {bad!r} in copy")
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
-                   [(SITE, "Home"), ("index.html", "User guide"), ("faq.html", "Questions"), ("report.html", "Report a bug"),
-                    (f"{SITE}/privacy", "Privacy"), (f"{SITE}/terms", "Terms")])
+                   [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"),
+                    ("whitepaper.html", "Whitepaper"), ("report.html", "Report a bug"), ("privacy.html", "Privacy"), ("terms.html", "Terms")])
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -346,7 +345,7 @@ page("faq.html", "Questions", "Answers to common questions about Fileglow, and w
     <p>To show, copy, move and delete your files. It is used for nothing else. On Android 10 and older, the storage permission does the same.</p>
 
     <h2>Does Fileglow go online?</h2>
-    <p>Only for what you set up: your own network shares and Dropbox, Wi-Fi transfer to your computer, and Google Play for the Pro purchase. Fileglow has no server of its own. See the <a href="{SITE}/privacy">privacy policy</a>.</p>
+    <p>Only for what you set up: your own network shares and Dropbox, Wi-Fi transfer to your computer, and Google Play for the Pro purchase. Fileglow has no server of its own. See the <a href="privacy.html">privacy policy</a>.</p>
 
     <h2>I deleted something by mistake</h2>
     <p>Tap Undo in the note that shows after the job, or open the trash from Home (or Settings, Home, files and trash, Open the trash) and use Put everything back or Choose what to put back. Things stay there 7, 30 or 90 days, as you set. Only Delete for good skips the trash, and it always asks first. Network shares have no trash, so be careful there.</p>
@@ -428,5 +427,20 @@ page("report.html", "Report a bug", "How to report a Fileglow bug or ask for a f
 
     <h2>Other ways</h2>
     <p>Prefer not to use GitHub? Write to <span class="mail">{MAIL}</span> (<a href="mailto:{MAIL}">write an email</a>).</p>
+    </div>
+""")
+
+
+# Pages ported from the old site (privacy, terms, whitepaper, what's new): src/<name>.body.html holds
+# title, description, h1, lede, a line "@@@", then the body. Links are already the guide's own.
+for _n, _label in (("privacy", "Legal"), ("terms", "Legal"), ("whitepaper", "Whitepaper"), ("changelog", "What's new")):
+    _t, _d, _h, _l, _b = (D.parent / "src" / f"{_n}.body.html").read_text().split("\n", 4)
+    _b = _b.split("@@@\n", 1)[1].strip()
+    page(f"{_n}.html", _t.split(" for Fileglow")[0] if _n in ("privacy", "terms") else _h, _d,
+         f"""    <p class="lbl">{_label}</p>
+    <h1>{_h}</h1>
+    <p class="lede">{_l}</p>
+    <div class="doc">
+{_b}
     </div>
 """)
