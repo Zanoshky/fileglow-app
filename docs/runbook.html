@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Runbook · Fileglow user guide</title>
-<meta name="description" content="When something in Fileglow goes wrong: a share that will not connect, a cut short copy, an unzip that stopped, OneDrive, search, Android/data, Pro and the subscription.">
+<meta name="description" content="Fixes for Fileglow when a share, a copy, an unzip, OneDrive, search, Android/data, Pro or the subscription goes wrong.">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Runbook · Fileglow user guide">
-<meta property="og:description" content="When something in Fileglow goes wrong: a share that will not connect, a cut short copy, an unzip that stopped, OneDrive, search, Android/data, Pro and the subscription.">
+<meta property="og:description" content="Fixes for Fileglow when a share, a copy, an unzip, OneDrive, search, Android/data, Pro or the subscription goes wrong.">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -407,51 +407,51 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     <div class="doc">
     <p class="lbl">Runbook</p>
     <h1>When something goes wrong</h1>
-    <p>This page tells you what you see, why it happens, and what fixes it. More answers are in the <a href="faq.html">questions</a>.</p>
+    <p>This page shows what you see, why it happens and how to fix it. More answers are in the <a href="faq.html">questions</a>.</p>
 
     <h2>A share will not connect</h2>
-    <p>Fileglow says why: the server was not found, it turned the connection down, or it did not answer.</p>
-    <ol><li>Check the address, the port, and that sharing is on.</li><li>Make sure the server is on the same network as the phone.</li><li>Check the user name, the password and the name of the shared folder.</li><li>Fileglow refuses an SFTP server whose key changed. This is on purpose. If you reinstalled the server, remove the share and add it again.</li></ol>
+    <p>Fileglow shows one of three reasons. The server was not found. The server refused the connection. The server did not answer.</p>
+    <ol><li>Check the address and the port. Make sure sharing is on.</li><li>Make sure the server is on the same network as the phone.</li><li>Check the user name, the password and the shared folder name.</li><li>Fileglow refuses an SFTP server that has a changed key. This is on purpose. If you reinstalled the server, remove the share. Then add it again.</li></ol>
 
     <h2>It says a share is not on a home or office network</h2>
-    <p>Plain FTP, and WebDAV with HTTPS off, send the password unencrypted. Fileglow sends it only to a server at a home or office address. It never sends it across the internet or on the Wi-Fi of a cafe. A mirror to such a share runs only on the Wi-Fi of its server.</p>
+    <p>Plain FTP sends the password unencrypted. WebDAV with HTTPS off does too. Fileglow sends the password only to a server at a home or office address. It never sends it across the internet. It never sends it on the Wi-Fi of a cafe. A mirror to such a share runs only on the Wi-Fi of its server.</p>
     <ol><li>Turn on HTTPS for WebDAV, or FTPS, or use SFTP.</li><li>Or use the local address of the server while you are on its network.</li></ol>
 
     <h2>It says a copy was cut short</h2>
-    <p>Fileglow closed while it copied, zipped or unzipped. The half made copy went to the trash. Fileglow did not touch the originals.</p>
+    <p>Fileglow closed during a copy, zip or unzip. Fileglow put the half made copy in the trash. Fileglow did not change the originals.</p>
     <ol><li>Copy or move again.</li></ol>
 
     <h2>An unzip or a copy out of an archive stopped</h2>
-    <p>The file unpacks to more than the free space. Fileglow stops before the phone fills, so a zip bomb cannot harm it.</p>
-    <ol><li>Free up space, or unzip to a drive with more room.</li><li>Do not open a tiny zip that says it holds gigabytes. It is not worth it.</li></ol>
+    <p>The file unpacks to more than the free space. Fileglow stops before the phone fills. A zip bomb cannot harm it.</p>
+    <ol><li>Free up space, or unzip to a drive with more room.</li><li>Do not open a small zip that says it holds gigabytes. It is not worth it.</li></ol>
 
     <h2>OneDrive says Unverified</h2>
-    <p>Microsoft is not yet done with its check of Fileglow as a publisher. The sign in is still the own page of Microsoft.</p>
-    <ol><li>Make sure the page is the sign in page of Microsoft, then go on.</li></ol>
+    <p>Microsoft has not finished its check of Fileglow as a publisher. The sign in still happens on the Microsoft page.</p>
+    <ol><li>Make sure the page is the Microsoft sign in page. Then continue.</li></ol>
 
     <h2>Search inside files misses some</h2>
     <p>The private index stops after the first 100,000 files.</p>
-    <ol><li>Search from the folder you need, not from the whole phone.</li></ol>
+    <ol><li>Search from the folder that you need, not from the whole phone.</li></ol>
 
     <h2>Android/data is empty</h2>
-    <p>Android keeps it closed to file managers.</p>
-    <ol><li>With Pro, install Shizuku, start it, and allow Fileglow.</li><li>Open the More of the folder, App data with Shizuku. After a restart, start Shizuku again.</li></ol>
+    <p>Android keeps this folder closed to file managers.</p>
+    <ol><li>With Pro, install Shizuku. Start it. Allow Fileglow.</li><li>Open More in the folder. Choose App data with Shizuku. After a restart, start Shizuku again.</li></ol>
 
     <h2>A mirror or Wi-Fi transfer stopped</h2>
-    <p>Mirrors run on Wi-Fi while charging, about every six hours. Wi-Fi transfer stops after 15 idle minutes, five wrong PINs, or leaving Wi-Fi.</p>
-    <ol><li>Tap Mirror now, or start Wi-Fi transfer again for a fresh PIN.</li></ol>
+    <p>Mirrors run on Wi-Fi while the phone charges. They run about every six hours. Wi-Fi transfer stops in three cases. It stops after 15 idle minutes. It stops after five wrong PINs. It stops when the phone leaves Wi-Fi.</p>
+    <ol><li>Tap Mirror now. Or start Wi-Fi transfer again to get a fresh PIN.</li></ol>
 
     <h2>A drive is still listed after removing it</h2>
-    <p>Drives that you saved before leave the phone only when you disconnect them.</p>
-    <ol><li>Open Settings, Pro, Network shares and cloud drives. Tap the drive, then Disconnect.</li></ol>
+    <p>Drives that you saved before stay on the phone until you disconnect them.</p>
+    <ol><li>Open Settings, Pro, Network shares and cloud drives.</li><li>Tap the drive. Then tap Disconnect.</li></ol>
 
     <h2>Pro is still locked</h2>
     <ol><li>Sign in to the Play Store with the Google account that bought Pro.</li><li>Open Settings, Pro again.</li></ol>
 
     <h2>The subscription will not start</h2>
-    <p>Insider runs through Google Play. It cannot start if the phone has no account, if the Play Store is old, or if the copy is not from Google Play.</p>
-    <ol><li>Open the Play Store once and check that it has your account.</li><li>Update Fileglow and the Play Store, then try the row again.</li></ol>
-    <p>To cancel, tap the same row, or open the Play Store, your profile, Payments and subscriptions.</p>
+    <p>Insider runs through Google Play. Insider cannot start in three cases. The phone has no account in the Play Store. The Play Store is out of date. The Fileglow copy did not come from Google Play.</p>
+    <ol><li>Open the Play Store once. Check that it has your account.</li><li>Update Fileglow and the Play Store. Then try the row again.</li></ol>
+    <p>To cancel, tap the same row. Or open the Play Store, then your profile, then Payments and subscriptions.</p>
     </div>
 
   </div>
