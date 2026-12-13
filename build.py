@@ -92,6 +92,7 @@ page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, 
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
     <p class="lede">Fileglow is a file manager. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. It is free. An optional Pro payment unlocks the power tools. It runs on phones and tablets.</p>
+    <p><strong>New in 1.43:</strong> The folder menu is shorter. Its tools (duplicates, similar photos, sorting photos and mirrors) now live on the Tools tab. Choices in Settings open in a drawer, so pages are shorter. Results show on the page, with no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began.</p>
     <p><strong>New in 1.40:</strong> A chosen option shows a blue border, not a tick. This applies to settings and to every menu. The files access screen is clear on Android 10 and 11.</p>
     <p><strong>New in 1.38:</strong> Pro and Insider show the reason when Google Play has no product in your country. Fileglow says that purchases are not possible where Google Play does not work. We fixed a rare crash when the app starts on some Android 16 phones. The Language page makes a name smaller to fit. It does not break a name inside a word.</p>
     <p><strong>New in 1.34:</strong> Every screen uses even spacing. Cards, labels and keys have the same spacing on every screen.</p>
@@ -144,7 +145,7 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
     <div class="with-shot">
       <div class="doc">
         <h2>Files</h2>
-        <p>Files opens your storage as folders. Each folder is a list, a Details view or a grid. Fileglow sorts it by name, date, size or type. Fileglow remembers the choice for each folder. The More menu of a folder has Sort and view. Set the defaults in Settings. Show hidden files is in Settings, Files only.</p>
+        <p>Files opens your storage as folders. Each folder is a list, a Details view or a grid. Fileglow sorts it by name, date, size or type. Fileglow remembers the choice for each folder. The More menu of a folder has Sort and view. Its tools are on the Tools tab. Set the defaults in Settings. Show hidden files is in Settings, Files only.</p>
         <p>Sort and view has eight sorts. Examples are Date taken, Added and Length. It has these views: List, Compact, Details, Grid and Gallery. It groups files by Day, Month, Kind or First letter. Hint chips show above the files. They show what the folder can tidy. The chips are Similar, Duplicates, Sort photos and Mirror. To turn them off, open Settings, Files.</p>
         <p>Details shows these columns: Name, Size, Modified and Kind. It shows as many columns as the screen fits. Tap a heading to sort by it. The grid has small, medium or large sizes. Pinch the grid to change the size one step. On a tablet or a phone turned sideways, the screen shows two columns. The left column shows the folder. The right column shows a preview.</p>
         <p>Tap a file to open it. Fileglow shows previews of photos, videos, PDFs, music, text and code. It also shows what is inside a zip. A song shows the cover from its album folder. An ePub book shows its cover. Details also shows checksums. Calculate the checksums, or paste the checksum that you received. Fileglow then says if the file matches.</p>
@@ -207,17 +208,17 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
     <div class="with-shot">
       <div class="doc">
         <h2>Settings</h2>
-        <p>Settings is the last item in the bar. It shows cards of rows. Each row says what is set now. A row opens its own small page. The arrow at its top left takes you back. Privacy, Help and feedback and About sit at the end, after the paid rows.</p>
+        <p>Settings is the last item in the bar. It shows cards of rows. Each row says what is set now. A row opens its own small page. Choices open in a drawer, so pages are short. The arrow at its top left takes you back. Privacy, Help and feedback and About sit at the end, after the paid rows.</p>
         <dl class="rows plate">
           <div><dt>Look</dt><dd>Fileglow starts on Follow the phone. It uses Light by day and Dark at night. The other looks are Light, Dark, and Black. Black is true black for OLED. If Phosphor or Hyprtile is your home screen, turn on Match my launcher to take its look. Or pick a ready launcher look. Then fine tune the theme, picture, glass and CRT tube. The look settings open on pages. Each page shows a small preview of each choice. The terminal themes shade each kind of file in its own colour.</dd></div>
           <div><dt>Language</dt><dd>Pick the language that Fileglow speaks. Or pick Follow the phone. The page shows the language that Fileglow speaks now. Words, dates and numbers follow your pick. The phone itself does not change.</dd></div>
           <div><dt>Home, files and trash</dt><dd>Show the verdict on Home, show tools on Home, show recent on Home, folders first, show hidden files, hints above the files, light up the places you use most, the preview column, the text size of the lists, ask before moving to the trash, how long the trash keeps things, and Open the trash.</dd></div>
           <div><dt>Pro</dt><dd>The Pro tools and the buy key, then Network shares and cloud drives, Wi-Fi transfer and Folder mirrors.</dd></div>
-          <div><dt>More apps</dt><dd>Hyprtile and Phosphor are the launchers. Fileglow can wear their looks.</dd></div>
+          <div><dt>More apps</dt><dd>More apps lists all our apps.</dd></div>
           <div><dt>Support the developer</dt><dd>If Fileglow helps you, you can support it. Insider is an optional subscription. It costs 0.99 a month through Google Play. The money pays for bug fixes. It also pays for the Dropbox and OneDrive links to keep working. Insiders get new features first. We read their requests first. They get an Insider mark in About.<br>When you subscribe, the row says thank you. It opens Google Play. There you can cancel at any time.</dd></div>
           <div><dt>Privacy</dt><dd>The page shows the promises as red ban chips. It lists every permission that Fileglow holds, and why. It explains how Fileglow keeps shares and transfers safe. It also shows the privacy policy in full.</dd></div>
           <div><dt>Help and feedback</dt><dd>It opens the guide, the report page, the privacy policy and the credits.</dd></div>
-          <div><dt>About</dt><dd>About is the last row. It has a page of its own. The page shows the version. Your files go only where you send them. Fileglow has no server of its own.</dd></div>
+          <div><dt>About</dt><dd>About is the last row. It has a page of its own. The page shows the version and when your plan began. Your files go only where you send them. Fileglow has no server of its own.</dd></div>
         </dl>
       </div>
       {shot("settings.jpg", SETTINGS_ALT, "Settings", "Cards of rows. Each row says what is set.")}
@@ -269,19 +270,19 @@ page("cookbook.html", "Cookbook", "Short Fileglow recipes. Undo a delete. Copy w
     <ol><li>Open Settings, Pro, Wi-Fi transfer. Start it.</li><li>On the computer, open the browser. Go to the address that Fileglow shows. Type the PIN.</li><li>Fileglow stops after 15 idle minutes. It also stops when you leave Wi-Fi.</li></ol>
 
     <h2>Remove duplicates (Pro)</h2>
-    <ol><li>Open a folder, then tap More, Find duplicates.</li><li>Check the list. The oldest copy stays. The rest go to the trash. Undo puts them back.</li></ol>
+    <ol><li>Open the folder, then open the Tools tab and choose Find duplicates.</li><li>Check the list. The oldest copy stays. The rest go to the trash. Undo puts them back.</li></ol>
 
     <h2>Keep the sharpest shot in a burst (Pro)</h2>
-    <ol><li>Open a folder, for example DCIM. Then tap More, Similar photos.</li><li>Each set shows the sharpest photo first. Tap Compare to see them side by side.</li><li>Tap Choose all but the sharpest. Or tap Keep only this on the photo you like. Then tap Trash, and tap again. Undo puts them back.</li></ol>
+    <ol><li>Open a folder, for example DCIM. Then open the Tools tab and choose Similar photos.</li><li>Each set shows the sharpest photo first. Tap Compare to see them side by side.</li><li>Tap Choose all but the sharpest. Or tap Keep only this on the photo you like. Then tap Trash, and tap again. Undo puts them back.</li></ol>
 
     <h2>Sort photos by place and date (Pro)</h2>
-    <ol><li>Open DCIM or Pictures, then tap More, Sort photos into folders.</li><li>Look at the preview tree, then press Sort.</li><li>If you change your mind, tap More, Put photos back.</li></ol>
+    <ol><li>Open DCIM or Pictures, then open the Tools tab and choose Sort photos.</li><li>Look at the preview tree, then press Sort.</li><li>If you change your mind, tap More, Put photos back.</li></ol>
 
     <h2>Keep files in the vault (Pro)</h2>
     <ol><li>Make a vault. Use a password of 15 or more characters. A few words make a good password.</li><li>Move files in. The vault locks two minutes after you leave Fileglow.</li></ol>
 
     <h2>Mirror a folder to your NAS (Pro)</h2>
-    <ol><li>Open the folder, then tap More, Mirror to a share.</li><li>Pick the share folder. The mirror runs on Wi-Fi when the phone charges. It never deletes.</li></ol>
+    <ol><li>Open the folder, then open the Tools tab and choose Mirror.</li><li>Pick the share folder. The mirror runs on Wi-Fi when the phone charges. It never deletes.</li></ol>
 
     <h2>Change the language</h2>
     <ol><li>Open Settings, Language.</li><li>Pick a language. Or pick Follow the phone to use the language of the phone.</li></ol>
