@@ -92,6 +92,7 @@ page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, 
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
     <p class="lede">Fileglow is a file manager. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. It is free. An optional Pro payment unlocks the power tools. It runs on phones and tablets.</p>
+    <p><strong>New in 1.47:</strong> Dropbox and OneDrive drives stay apart when two accounts have the same email address. Fileglow knows each drive by the account number that Dropbox or Microsoft gives it, not by the email address.</p>
     <p><strong>New in 1.46:</strong> Settings has one More apps row. It says Other apps by Zanoshky and opens the list of our apps on its own page.</p>
     <p><strong>New in 1.44:</strong> Insider Lifetime is new. It is a one time purchase at 49.99, beside the monthly Insider plan. It is not a subscription. It unlocks Insider and Pro for good. It sits in Settings, under Support the developer.</p>
     <p><strong>New in 1.43:</strong> The folder menu is shorter. Its tools (duplicates, similar photos, sorting photos and mirrors) now live on the Tools tab. Choices in Settings open in a drawer, so pages are shorter. Results show on the page, with no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began.</p>
