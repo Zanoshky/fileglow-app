@@ -92,6 +92,7 @@ page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, 
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
     <p class="lede">Fileglow is a file manager. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. It is free. An optional Pro payment unlocks the power tools. It runs on phones and tablets.</p>
+    <p><strong>New in 1.50:</strong> The storage buttons moved to the top right of Files. With an SD card or a USB drive in, each folder on the phone shows a button for Internal storage, each SD card and each USB drive. One tap opens it. The copy and move bar at the bottom no longer has them. Home also has the same space on the left and the right.</p>
     <p><strong>New in 1.49:</strong> While you copy or move files, the bar at the bottom has a button for each storage: Internal storage, each SD card and each USB drive. One tap opens it. The buttons show when an SD card or a USB drive is in.</p>
     <p><strong>New in 1.48:</strong> Nothing shows through the buttons at the bottom of the screen any more. Icons and marks stay readable in dark mode on every phone.</p>
     <p><strong>New in 1.47:</strong> Dropbox and OneDrive drives stay apart when two accounts have the same email address. Fileglow knows each drive by the account number that Dropbox or Microsoft gives it, not by the email address.</p>
@@ -158,7 +159,7 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
         <p>To pick files, touch and hold a row. Or tap the tick in the header. Tap more rows to add them.</p>
         <dl class="rows plate">
           <div><dt>On a file or picked files</dt><dd>Open with, Send to another app, Copy, Move, Rename, Zip, Unzip here, Move to the trash, Delete for good, Details, Copy the path and Pin to Home.</dd></div>
-          <div><dt>Copy and move</dt><dd>Pick Copy or Move. Open the folder you want. Then tap Paste here (or Move here). With an SD card or a USB drive in, the bar has a button for each storage, so one tap takes you there.</dd></div>
+          <div><dt>Copy and move</dt><dd>Pick Copy or Move. Open the folder you want. Then tap Paste here (or Move here). With an SD card or a USB drive in, the top right of Files has a button for each storage, so one tap takes you there, also while you paste.</dd></div>
           <div><dt>Rename many</dt><dd>Pick several files. Tap Rename. Type one name on each line. Or use find and replace.</dd></div>
           <div><dt>In a folder's More</dt><dd>New folder, New text file, Select all, Sort and view, Refresh, and the Pro tools for that folder.</dd></div>
         </dl>
