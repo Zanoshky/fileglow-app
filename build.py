@@ -92,9 +92,13 @@ page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, 
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
     <p class="lede">Fileglow is a file manager. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. It is free. An optional Pro payment unlocks the power tools. It runs on phones and tablets.</p>
-    <p><strong>Which version is this?</strong> The version on Google Play today is 1.50. This guide also explains the next update, 1.54. It is built and in testing, and it is not on Google Play yet. Every part that needs 1.54 says "in the next update". If a part does not say that, it works in 1.50.</p>
-    <p><strong>In the next update (1.54):</strong> Every warning and choice opens in a drawer at the bottom of the screen. Fileglow shows USB sticks and SD cards as storage, also on phones that Android does not give an app folder on the stick.</p>
-    <p><strong>In the next update (1.54):</strong> The photo viewer has a star key for favourites, a slideshow, Motion Photos and a Photo info page. The video and music player has speed, gestures, subtitles and sound in the background. Tags and folder groups are new, and Hidden from galleries shows the folders that gallery apps skip. In Settings, Home, files and trash, Opening files, each kind of file has a row that says which app opens it.</p>
+    <p><strong>Which version is this?</strong> The version on Google Play today is 1.57. This guide describes everything in 1.57, and everything in it is on Google Play. Versions 1.51 to 1.56 were tested first and reached Google Play together with 1.57.</p>
+    <p><strong>New in 1.57:</strong> Photos that you move to the trash no longer show up as albums in other gallery apps. In Settings, Home, files and trash, the Trash group has a new row, Undo notice. Choose Undo for 6 seconds, Undo for 3 seconds or No Undo. The Trash page can always put things back, also when you choose No Undo.</p>
+    <p><strong>New in 1.56:</strong> Copy and move check the copy before the original goes. Fileglow reads the new copy back and compares its SHA-256 checksum with the original. If the copy is bad, Fileglow removes it and keeps the original. Copies into the vault are checked the same way. While it checks, the job says "Checking the copy". Some SD cards and USB sticks do not keep the modified date of a file. When that happens, the note of the job says so.</p>
+    <p><strong>New in 1.55:</strong> Every row in Settings has its icon. The switch rows had none before.</p>
+    <p><strong>New in 1.53:</strong> Fileglow shows USB sticks and SD cards as storage, also on phones that Android does not give an app folder on the stick.</p>
+    <p><strong>New in 1.52:</strong> The photo viewer has a star key for favourites, a slideshow, Motion Photos and a Photo info page. The video and music player has speed, gestures, subtitles and sound in the background. Tags and folder groups are new, and Hidden from galleries shows the folders that gallery apps skip. In Settings, Home, files and trash, Opening files, each kind of file has a row that says which app opens it.</p>
+    <p><strong>New in 1.51:</strong> Every warning and choice opens in a drawer at the bottom of the screen.</p>
     <p><strong>New in 1.50:</strong> The storage buttons moved to the top right of Files. With an SD card or a USB drive in, each folder on the phone shows a button for Internal storage, each SD card and each USB drive. One tap opens it. The copy and move bar at the bottom no longer has them. Home also has the same space on the left and the right.</p>
     <p><strong>New in 1.49:</strong> While you copy or move files, the bar at the bottom has a button for each storage: Internal storage, each SD card and each USB drive. One tap opens it. The buttons show when an SD card or a USB drive is in.</p>
     <p><strong>New in 1.48:</strong> Nothing shows through the buttons at the bottom of the screen any more. Icons and marks stay readable in dark mode on every phone.</p>
@@ -155,19 +159,19 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
       <div class="doc">
         <h2>Files</h2>
         <p>Files opens your storage as folders. Each folder is a list, a Details view or a grid. Fileglow sorts it by name, date, size or type. Fileglow remembers the choice for each folder. The More menu of a folder has Sort and view. Its tools are on the Tools tab. Set the defaults in Settings. Show hidden files is in Settings, Home, files and trash.</p>
-        <p>Sort and view has eight sorts. Examples are Date taken, Added and Length. It has these views: List, Compact, Details, Grid and Gallery. It groups files by Day, Month, Kind or First letter. In the next update (1.54) it also has Same shot, which stacks photos that were taken together, and a Favourites choice: All files or Favourites only. Hint chips show above the files. They show what the folder can tidy. The chips are Similar, Duplicates, Sort photos and Mirror. To turn them off, open Settings, Home, files and trash.</p>
+        <p>Sort and view has eight sorts. Examples are Date taken, Added and Length. It has these views: List, Compact, Details, Grid and Gallery. It groups files by Day, Month, Kind or First letter. It also has Same shot, which stacks photos that were taken together, and a Favourites choice: All files or Favourites only. Hint chips show above the files. They show what the folder can tidy. The chips are Similar, Duplicates, Sort photos and Mirror. To turn them off, open Settings, Home, files and trash.</p>
         <p>Details shows these columns: Name, Size, Modified and Kind. It shows as many columns as the screen fits. Tap a heading to sort by it. The grid has small, medium or large sizes. Pinch the grid to change the size one step. On a tablet or a phone turned sideways, the screen shows two columns. The left column shows the folder. The right column shows a preview.</p>
         <p>Tap a file to open it. Fileglow shows previews of photos, videos, PDFs, music, text and code. It also shows what is inside a zip. A song shows the cover from its album folder. An ePub book shows its cover. Details also shows checksums. Calculate the checksums, or paste the checksum that you received. Fileglow then says if the file matches.</p>
         <p>A photo on the phone opens in the Fileglow viewer. Pinch or double tap to zoom. Swipe left and right to move through the photos in the folder. At the top, tap Open in Pure Peek to send the photo to Pure Peek, the full viewer. If Pure Peek is not installed, Get Pure Peek shows. To choose another app for photos, open Settings, Home, files and trash, Opening files, Photos open in.</p>
-        <p><strong>In the next update (1.54):</strong> The keys at the foot of the viewer are Move to the trash, Share, a star (Add to favourites), Photo info, Rotate view, Set as and Slideshow. Slideshow opens a sheet: Start slideshow, Time for each photo, Start again at the end and Keep the screen on. A Motion Photo has a Motion key that plays its clip, with Sound on and Sound off. Photo info lists the file, camera, picture and place details. The Photo viewer group in Settings, Home, files and trash has five switches: Keep zoom between photos, Pull down to close, Volume keys change the photo, Sharp pixels in small pictures and A touch pauses the slideshow.</p>
-        <p><strong>In the next update (1.54):</strong> Fileglow has its own player for videos and music. To use it, open Settings, Home, files and trash, Opening files. Pick Fileglow's player under Videos open in or Music opens in. Until you do, a video or a song opens in the default app of the phone. The player has Back 10 seconds, Forward 10 seconds, Speed, Loop, Subtitles and a Sleep timer. Hold the screen for 2x speed, double tap to skip 10 seconds, and swipe for brightness and volume. Keep the sound playing lets the sound go on when the screen leaves, with a notice to pause or stop it. Three rows in Settings, Home, files and trash, Opening files, turn these on or off: Subtitles on for films, Player gestures and Keep sound playing in the background.</p>
+        <p>The keys at the foot of the viewer are Move to the trash, Share, a star (Add to favourites), Photo info, Rotate view, Set as and Slideshow. Slideshow opens a sheet: Start slideshow, Time for each photo, Start again at the end and Keep the screen on. A Motion Photo has a Motion key that plays its clip, with Sound on and Sound off. Photo info lists the file, camera, picture and place details. The Photo viewer group in Settings, Home, files and trash has five switches: Keep zoom between photos, Pull down to close, Volume keys change the photo, Sharp pixels in small pictures and A touch pauses the slideshow.</p>
+        <p>Fileglow has its own player for videos and music. To use it, open Settings, Home, files and trash, Opening files. Pick Fileglow's player under Videos open in or Music opens in. Until you do, a video or a song opens in the default app of the phone. The player has Back 10 seconds, Forward 10 seconds, Speed, Loop, Subtitles and a Sleep timer. Hold the screen for 2x speed, double tap to skip 10 seconds, and swipe for brightness and volume. Keep the sound playing lets the sound go on when the screen leaves, with a notice to pause or stop it. Three rows in Settings, Home, files and trash, Opening files, turn these on or off: Subtitles on for films, Player gestures and Keep sound playing in the background.</p>
         <p>To pick files, touch and hold a row. Or tap the tick in the header. Tap more rows to add them.</p>
         <dl class="rows plate">
           <div><dt>On a file or picked files</dt><dd>Open with, Send to another app, Copy, Move, Rename, Zip, Unzip here, Move to the trash, Delete for good, Details, Copy the path and Pin to Home.</dd></div>
           <div><dt>Copy and move</dt><dd>Pick Copy or Move. Open the folder you want. Then tap Paste here (or Move here). With an SD card or a USB drive in, the top right of Files has a button for each storage, so one tap takes you there, also while you paste.</dd></div>
           <div><dt>Rename many</dt><dd>Pick several files. Tap Rename. Type one name on each line. Or use find and replace.</dd></div>
-          <div><dt>Favourites and hidden folders (in the next update, 1.54)</dt><dd>Pick files, then More, then Add to favourites. A favourite shows a star. Favourites is free. Home has a Collections card with Favourites and Tags. In the More menu of a folder, Hide from gallery apps adds a .nomedia file, so gallery apps stop showing the folder. Show in gallery apps removes it. Hidden from galleries on Home lists the folders that gallery apps skip.</dd></div>
-          <div><dt>Dates and names (in the next update, 1.54)</dt><dd>Pick photos, then More, then Set date taken. Type the date like 2024-01-31 10:15. Fileglow writes the date into a copy and moves the old photo to the trash, so Undo works. In Rename many, Fill from details writes the lines for you: Date taken, Date and counter, Camera model or Original name. When a name is already in use, the Keep both, Skip or Replace question shows the new file as New and the old file as Already here. A copy or move of a folder with more than 1,000 files or 1 GB asks first.</dd></div>
+          <div><dt>Favourites and hidden folders</dt><dd>Pick files, then More, then Add to favourites. A favourite shows a star. Favourites is free. Home has a Collections card with Favourites and Tags. In the More menu of a folder, Hide from gallery apps adds a .nomedia file, so gallery apps stop showing the folder. Show in gallery apps removes it. Hidden from galleries on Home lists the folders that gallery apps skip.</dd></div>
+          <div><dt>Dates and names</dt><dd>Pick photos, then More, then Set date taken. Type the date like 2024-01-31 10:15. Fileglow writes the date into a copy and moves the old photo to the trash, so Undo works. In Rename many, Fill from details writes the lines for you: Date taken, Date and counter, Camera model or Original name. When a name is already in use, the Keep both, Skip or Replace question shows the new file as New and the old file as Already here. A copy or move of a folder with more than 1,000 files or 1 GB asks first.</dd></div>
           <div><dt>In a folder's More</dt><dd>New folder, New text file, Select all, Sort and view, Refresh, and the Pro tools for that folder.</dd></div>
         </dl>
       </div>
@@ -180,9 +184,9 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
         <p>Your files can be the only copy of your photos. Safety of your files comes first. All of this is free.</p>
         <dl class="rows plate">
           <div><dt>Names already here</dt><dd>If a paste has names that already exist here, Fileglow asks once. The choices are: Keep both (the new ones get a number), Skip them, or Replace. Replace moves the old file to the trash. It merges folders. Fileglow offers Replace only on the storage of the phone itself.</dd></div>
-          <div><dt>Trash and Undo</dt><dd>Move to the trash puts items in a trash on that volume. The trash keeps them for 1, 7, 30 or 90 days, or never empties itself (30 days unless you change it). The choices are 1 day, 7 days, 30 days, 90 days and Never. After a job, a note shows Undo. One tap on Undo brings everything back.<br>The trash page shows a picture of each item. Tap an item to look at it. It stays in the trash. Put everything back sends all items home at once. Choose what to put back lets you pick items. Hold an item to start.</dd></div>
+          <div><dt>Trash and Undo</dt><dd>Move to the trash puts items in a trash on that volume. The trash keeps them for 1, 7, 30 or 90 days, or never empties itself (30 days unless you change it). The choices are 1 day, 7 days, 30 days, 90 days and Never. After a job, a note shows Undo. One tap on Undo brings everything back. The Undo notice row in Settings, Home, files and trash, Trash group, sets how long the note shows: Undo for 6 seconds (the start), Undo for 3 seconds or No Undo. The Trash page can always put things back. Photos in the trash do not show as albums in other gallery apps.<br>The trash page shows a picture of each item. Tap an item to look at it. It stays in the trash. Put everything back sends all items home at once. Choose what to put back lets you pick items. Hold an item to start.</dd></div>
           <div><dt>Delete for good</dt><dd>Fileglow always asks first. You cannot undo it.</dd></div>
-          <div><dt>Checked copies</dt><dd>Fileglow checks the whole copy before it removes the original. Only one file job runs at a time.</dd></div>
+          <div><dt>Checked copies</dt><dd>Copy and move read the new copy back and compare its SHA-256 checksum with the original before an original goes. This covers every move and copies into the vault. A bad copy is removed and the original stays. While it checks, the job says "Checking the copy". If a card or a stick will not keep the modified dates of files, the note of the job names it. Only one file job runs at a time.</dd></div>
           <div><dt>Leave the app</dt><dd>Copy, move, zip and unzip jobs continue after you leave Fileglow. They also continue when the screen goes off. A notice shows the job, its progress and Stop.</dd></div>
           <div><dt>A copy was cut short</dt><dd>If Fileglow closes during a copy, zip or unzip, the partial copy goes to the trash at the next start. A note explains this. Fileglow never touches the originals.</dd></div>
         </dl>
@@ -214,8 +218,8 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
         <div><dt>Find duplicates</dt><dd>Find duplicates lists files with the very same bytes. Fileglow checks each file whole. Each file shows a picture, on a page of its own. The oldest file stays, unless you keep another. Compare shows a set side by side. The rest of the files go to the trash. Undo puts them back.</dd></div>
         <div><dt>Similar photos</dt><dd>Similar photos finds shots that look alike. These shots are taken seconds apart, such as a burst or a few tries at one picture. They match even when a few pixels differ. Each set suggests its sharpest photo to keep. Fileglow chooses nothing until you tap. Tap Choose all but the sharpest, or tap Keep only this on the one you like. Compare shows sharpness, time and size side by side. Photos go to the trash. Undo puts them back.</dd></div>
         <div><dt>Sort photos</dt><dd>Fileglow puts photos into folders. It sorts by where and when you took each photo. It uses a place list inside the app. A preview shows the folder tree first. Nothing moves until you press Sort. To put photos back, use More in the folder. This undoes the sort, even days later.</dd></div>
-        <div><dt>Tags and folder groups (in the next update, 1.54)</dt><dd>Pick files, then More, then Tag this. Type a new tag or tap a tag in use. Home, Collections, Tags lists every tag and opens the files that carry it. A tag can be renamed or deleted. Deleting a tag takes it off every file. The files stay as they are. Pick folders, then More, then Folder group. A folder group opens its folders together as one grid. Nothing moves on disk. Without Pro, a tag or a group that is already made still opens.</dd></div>
-        <div><dt>Share without hidden data (in the next update, 1.54)</dt><dd>Share without hidden data sends a copy of a photo or video. The copy has no place, camera, dates or owner details. The original stays as it is. Fileglow leaves out a file whose hidden data it cannot take out, and says so. A Motion Photo goes out as the photo, without its short video. To make it the rule for every share, turn on Always share without hidden data in Settings, Home, files and trash.</dd></div>
+        <div><dt>Tags and folder groups</dt><dd>Pick files, then More, then Tag this. Type a new tag or tap a tag in use. Home, Collections, Tags lists every tag and opens the files that carry it. A tag can be renamed or deleted. Deleting a tag takes it off every file. The files stay as they are. Pick folders, then More, then Folder group. A folder group opens its folders together as one grid. Nothing moves on disk. Without Pro, a tag or a group that is already made still opens.</dd></div>
+        <div><dt>Share without hidden data</dt><dd>Share without hidden data sends a copy of a photo or video. The copy has no place, camera, dates or owner details. The original stays as it is. Fileglow leaves out a file whose hidden data it cannot take out, and says so. A Motion Photo goes out as the photo, without its short video. To make it the rule for every share, turn on Always share without hidden data in Settings, Home, files and trash.</dd></div>
         <div><dt>App data with Shizuku</dt><dd>Open Android/data and obb through the Shizuku app. This works on Android 11 and newer. Folders of many thousand files open too.</dd></div>
       </dl>
     </div>
@@ -227,7 +231,7 @@ page("guide.html", "Guide", "How to use Fileglow. Home, Files, Find and Settings
         <dl class="rows plate">
           <div><dt>Look</dt><dd>Fileglow starts on Follow the phone. It uses Light by day and Dark at night. The other looks are Light, Dark, and Black. Black is true black for OLED. If Phosphor or Hyprtile is your home screen, turn on Match my launcher to take its look. Or pick a ready launcher look. Then fine tune the theme, picture, glass and CRT tube. The look settings open on pages. Each page shows a small preview of each choice. The terminal themes shade each kind of file in its own colour.</dd></div>
           <div><dt>Language</dt><dd>Pick the language that Fileglow speaks. Or pick Follow the phone. The page shows the language that Fileglow speaks now. Words, dates and numbers follow your pick. The phone itself does not change.</dd></div>
-          <div><dt>Home, files and trash</dt><dd>Show the verdict on Home, show tools on Home, show recent on Home, folders first, show hidden files, hints above the files, light up the places you use most, the preview column, the text size of the lists, ask before moving to the trash, how long the trash keeps things, and Open the trash. In the next update (1.54) the page also has Opening files: one row each for Photos open in, Videos open in, Music opens in, PDFs open in, Documents open in, Text and code open in, Archives open in and Other files open in. Each row lists Fileglow's own viewer or player where there is one, Ask every time, The phone's default and every app on the phone that can open the kind. Photos and archives start on Fileglow. The other kinds start on the phone's default. The page also has the Photo viewer group, Always share without hidden data under Share (Pro), Number the picked files, Size on grid cells and Show collections on Home.</dd></div>
+          <div><dt>Home, files and trash</dt><dd>Show the verdict on Home, show tools on Home, show recent on Home, folders first, show hidden files, hints above the files, light up the places you use most, the preview column, the text size of the lists, ask before moving to the trash, Undo notice, how long the trash keeps things, and Open the trash. The page also has Opening files: one row each for Photos open in, Videos open in, Music opens in, PDFs open in, Documents open in, Text and code open in, Archives open in and Other files open in. Each row lists Fileglow's own viewer or player where there is one, Ask every time, The phone's default and every app on the phone that can open the kind. Photos and archives start on Fileglow. The other kinds start on the phone's default. The page also has the Photo viewer group, Always share without hidden data under Share (Pro), Number the picked files, Size on grid cells and Show collections on Home.</dd></div>
           <div><dt>Pro</dt><dd>The Pro tools and the buy key, then Network shares and cloud drives, Wi-Fi transfer and Folder mirrors.</dd></div>
           <div><dt>More apps</dt><dd>One row, Other apps by Zanoshky. It opens the list of all our apps on its own page.</dd></div>
           <div><dt>Support the developer</dt><dd>If Fileglow helps you, you can support it. Insider is an optional subscription. It costs 0.99 a month through Google Play. The money pays for bug fixes. It also pays for the Dropbox and OneDrive links to keep working. Insiders get new features first. We read their requests first. They get an Insider mark in About. Insider Lifetime is a one time purchase at 49.99 instead. It is not a subscription. It unlocks Insider and Pro for good.<br>When you subscribe, the row says thank you. It opens Google Play. There you can cancel at any time.</dd></div>
@@ -267,7 +271,7 @@ page("cookbook.html", "Cookbook", "Short Fileglow recipes. Undo a delete. Copy w
     <p>Each recipe takes a few taps. A recipe marked Pro needs Pro. The other recipes are free.</p>
 
     <h2>Restore a deleted file</h2>
-    <ol><li>Tap Undo in the note after the job.</li><li>If you missed the note, open the trash from Home. Tap an item to look at it.</li><li>Tap Put everything back. Or tap Choose what to put back, then tap the items you want.</li></ol>
+    <ol><li>Tap Undo in the note after the job. You can set how long the note shows, or turn it off, in Settings, Home, files and trash, Undo notice.</li><li>If you missed the note, open the trash from Home. Tap an item to look at it.</li><li>Tap Put everything back. Or tap Choose what to put back, then tap the items you want.</li></ol>
 
     <h2>Copy without overwriting</h2>
     <ol><li>Pick the files, then tap Copy.</li><li>Open the folder that you want. Tap Paste here.</li><li>If a name is in use, pick Keep both. The new files get a number.</li></ol>
@@ -299,31 +303,31 @@ page("cookbook.html", "Cookbook", "Short Fileglow recipes. Undo a delete. Copy w
     <h2>Mirror a folder to your NAS (Pro)</h2>
     <ol><li>Open the folder, then open the Tools tab and choose Mirror.</li><li>Pick the share folder. The mirror runs on Wi-Fi when the phone charges. It never deletes.</li></ol>
 
-    <h2>Show a USB stick or an SD card (in the next update, 1.54)</h2>
+    <h2>Show a USB stick or an SD card</h2>
     <ol><li>Plug in the USB stick or the SD card.</li><li>Open Files. In a folder on the phone, tap its button at the top right.</li><li>The buttons are Internal storage, each SD card and each USB drive. Tap one to open it.</li></ol>
 
-    <h2>Pick a favourite photo (in the next update, 1.54)</h2>
+    <h2>Pick a favourite photo</h2>
     <ol><li>Open the photo. Tap the star key at the foot.</li><li>To see all favourites, open Home. Tap Favourites in the Collections card.</li></ol>
 
-    <h2>Play a slideshow (in the next update, 1.54)</h2>
+    <h2>Play a slideshow</h2>
     <ol><li>Open a photo in a folder with more photos.</li><li>Tap Slideshow at the foot. Pick Time for each photo.</li><li>Tap Start slideshow. To stop it, tap Back.</li></ol>
 
-    <h2>Choose the app that opens a kind of file (in the next update, 1.54)</h2>
+    <h2>Choose the app that opens a kind of file</h2>
     <ol><li>Open Settings, Home, files and trash.</li><li>Under Opening files, tap a row, for example Videos open in.</li><li>Pick Fileglow's player, Ask every time, The phone's default, or an app from the list.</li></ol>
 
-    <h2>Watch a film at another speed (in the next update, 1.54)</h2>
+    <h2>Watch a film at another speed</h2>
     <ol><li>Under Opening files, pick Fileglow's player for Videos open in.</li><li>Tap a film. Tap Speed in the player.</li><li>To go faster for a moment, hold the screen. It plays at 2x while you hold.</li></ol>
 
-    <h2>Tag files (Pro, in the next update, 1.54)</h2>
+    <h2>Tag files (Pro)</h2>
     <ol><li>Pick the files. Tap More, then Tag this.</li><li>Type a new tag and tap Add. Or tap a tag that is in use.</li><li>To find them later, open Home. Tap Tags in the Collections card.</li></ol>
 
-    <h2>Open folders together (Pro, in the next update, 1.54)</h2>
+    <h2>Open folders together (Pro)</h2>
     <ol><li>Pick the folders. Tap More, then Folder group.</li><li>Tap New group from these folders. Type a Group name.</li><li>The group shows on Home as a card. It opens its folders as one grid. Nothing moves on disk.</li></ol>
 
-    <h2>Hide a folder from gallery apps (in the next update, 1.54)</h2>
+    <h2>Hide a folder from gallery apps</h2>
     <ol><li>Open the folder. Tap More, then Hide from gallery apps.</li><li>To show it again, tap More, then Show in gallery apps. Home also lists these folders under Hidden from galleries.</li></ol>
 
-    <h2>Share a photo without hidden data (Pro, in the next update, 1.54)</h2>
+    <h2>Share a photo without hidden data (Pro)</h2>
     <ol><li>Pick the photos. Tap Share. On the sheet, tap Share without hidden data.</li><li>The copy has no place, camera, dates or owner details. The original stays as it is.</li></ol>
 
     <h2>Change the language</h2>
@@ -380,22 +384,22 @@ page("runbook.html", "Runbook", "Fixes for Fileglow when a share, a copy, an unz
     <p>Drives that you saved before stay on the phone until you disconnect them.</p>
     <ol><li>Open Settings, Pro, Network shares and cloud drives.</li><li>Tap the drive. Then tap Disconnect.</li></ol>
 
-    <h2>A USB stick or an SD card does not show (in the next update, 1.54)</h2>
+    <h2>A USB stick or an SD card does not show</h2>
     <p>Fileglow lists the storage that Android mounts. A stick with a file system that Android does not read stays hidden. A phone with no OTG support cannot read a stick either.</p>
     <ol><li>Take the stick out and plug it in again. Wait a few seconds.</li><li>Open Files. In a folder on the phone, look for its button at the top right.</li><li>Check that another app on the phone can see the stick. If no app can, Android has not mounted it.</li></ol>
 
-    <h2>A film opens in another app (in the next update, 1.54)</h2>
+    <h2>A film opens in another app</h2>
     <p>Videos and music open in the default app of the phone until you choose Fileglow's player.</p>
     <ol><li>Open Settings, Home, files and trash. Under Opening files, tap Videos open in or Music opens in.</li><li>Pick Fileglow's player.</li></ol>
 
-    <h2>The sound stops when the screen goes off (in the next update, 1.54)</h2>
+    <h2>The sound stops when the screen goes off</h2>
     <ol><li>Open Settings, Home, files and trash. Turn on Keep sound playing in the background.</li><li>Make sure that Android lets Fileglow show notices. The player goes on with a notice to pause or stop it.</li></ol>
 
-    <h2>Tag this or Folder group says Pro (in the next update, 1.54)</h2>
+    <h2>Tag this or Folder group says Pro</h2>
     <p>Making a tag or a folder group is part of Pro. A tag or a group that you already made still opens.</p>
     <ol><li>Unlock Pro in Settings, Pro. Then try again.</li></ol>
 
-    <h2>A file is missing from a share without hidden data (in the next update, 1.54)</h2>
+    <h2>A file is missing from a share without hidden data</h2>
     <p>Fileglow cannot take the hidden data out of every file type. It leaves such a file out and says which one. The short video behind a Motion Photo is left out on purpose.</p>
     <ol><li>Tap Share the rest to send the other files. Or turn off Share without hidden data for that file.</li></ol>
 
@@ -421,7 +425,7 @@ page("faq.html", "Questions", "Answers to common questions about Fileglow. Find 
     <p>Fileglow goes online only for what you set up. That is your own network shares, Dropbox and Wi-Fi transfer to your computer. Google Play handles the Pro purchase. Fileglow has no server of its own. See the <a href="privacy.html">privacy policy</a>.</p>
 
     <h2>I deleted something by mistake</h2>
-    <p>Tap Undo in the note that shows after the job. You can also open the trash from Home. The path is Settings, Home, files and trash, Open the trash.</p>
+    <p>Tap Undo in the note that shows after the job. Settings, Home, files and trash, Undo notice sets it to 6 seconds, 3 seconds or No Undo. You can also open the trash from Home. The path is Settings, Home, files and trash, Open the trash.</p>
     <p>In the trash, use Put everything back or Choose what to put back. Items stay in the trash for 1, 7, 30 or 90 days, or until you empty it if you pick Never. You set the period in Settings, Home, files and trash. Only Delete for good skips the trash. Fileglow always asks first. Network shares have no trash. Be careful with them.</p>
 
     <h2>It says a copy was cut short</h2>
@@ -459,13 +463,13 @@ page("faq.html", "Questions", "Answers to common questions about Fileglow. Find 
     <h2>Android/data is empty</h2>
     <p>Android keeps it closed. With Pro, the App data with Shizuku option opens it on Android 11 and newer. You must install Shizuku and start it. Then allow Fileglow in its list of apps.</p>
 
-    <h2>Where are my favourites and tags? (in the next update, 1.54)</h2>
+    <h2>Where are my favourites and tags?</h2>
     <p>Open Home. The Collections card has Favourites and Tags. Folder groups have a card below it. You can hide these cards. Open Settings, Home, files and trash. Turn off Show collections on Home. Fileglow keeps them on the phone, in its own list. The files stay in their folders.</p>
 
-    <h2>Does Hidden from galleries delete anything? (in the next update, 1.54)</h2>
+    <h2>Does Hidden from galleries delete anything?</h2>
     <p>No. Hide from gallery apps adds a file named .nomedia to the folder. Gallery apps skip a folder that has it. Show in gallery apps removes that file. Your photos stay where they are.</p>
 
-    <h2>Which app opens my files? (in the next update, 1.54)</h2>
+    <h2>Which app opens my files?</h2>
     <p>Photos and archives open in Fileglow. Other kinds open in the default app of the phone. You can change each kind. Open Settings, Home, files and trash, Opening files. Open with in the menu of a file always asks.</p>
 
     <h2>No launcher look</h2>
