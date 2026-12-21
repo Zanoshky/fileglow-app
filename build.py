@@ -11,6 +11,21 @@ D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/fileglow-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.fileglow&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dfileglow-2026-11"
 MAIL = "support@zanoski.com"
+SITE = "https://zanoshky.github.io/fileglow-app/"
+HOME_TITLE = "Fileglow: file manager for Android"
+HOME_DESC = "Fileglow is a private file manager for Android. It has no ads and never writes over your files. Free, with an optional Pro for network shares and cloud drives."
+LD = """{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Fileglow: File Manager",
+  "operatingSystem": "Android 10 or later",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A private file manager for Android with no ads, no account and no tracking. It never writes over your files. Free, with an optional Pro for network shares, cloud drives and more.",
+  "url": "https://play.google.com/store/apps/details?id=com.zanoshky.fileglow",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free to use. Pro and Insider are optional in-app purchases on Google Play."},
+  "publisher": {"@type": "Person", "name": "Marko Zanoški", "url": "https://zanoski.com"}
+}"""
+PAGES_OUT = []
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
 
 CSS = "\n".join((D / f).read_text() for f in ("tokens.css", "style.css"))
@@ -32,6 +47,11 @@ def page(name, title, desc, body):
     for bad in ("\u2014", "\u2013", " - "):
         if bad in body:
             raise SystemExit(f"{name}: dash {bad!r} in copy")
+    home = name == "index.html"
+    full = HOME_TITLE if home else f"{title} · Fileglow user guide"
+    url = SITE if home else SITE + name
+    ld = f'<script type="application/ld+json">{LD}</script>\n' if home else ""
+    PAGES_OUT.append(name)
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
                    [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"),
@@ -41,13 +61,17 @@ def page(name, title, desc, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Fileglow user guide</title>
+<title>{full}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="{title} · Fileglow user guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{full}">
 <meta property="og:description" content="{desc}">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}img/home.jpg">
+{ld}<link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>{CSS}</style>
@@ -88,10 +112,17 @@ PRIVACY_ALT = "Privacy: red ban chips No ads, No tracking, No analytics, No cras
 DELETE_ALT = "A sheet over the folder list in Light: Delete for good? DCIM will be gone, not in the trash. This cannot be undone. With Cancel and Delete."
 TERMINAL_ALT = "Fileglow Home in a blue Phosphor terminal look: internal storage 1.87 GB free, the kind tiles, Recent and Jumps in glowing mono type, with lowercase labels in the bar."
 
-page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, reliable file manager for Android phones and tablets.", f"""
+page("index.html", "Home", HOME_DESC, f"""
     <p class="lbl">User guide</p>
     <h1>Fileglow</h1>
-    <p class="lede">Fileglow is a file manager. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. It is free. An optional Pro payment unlocks the power tools. It runs on phones and tablets.</p>
+    <p class="lede">Fileglow is a private file manager for Android 10 and up, on phones and tablets. Privacy comes first, then reliability, then simplicity. It has no ads, no account and no tracking. It never writes over your files. Fileglow is a file manager by Marko Zanoški, so do not mix it up with other products of a similar name.</p>
+    <p>The app is free. Pro is one optional payment on Google Play, 2.49 (1.99 in some countries), with no subscription. Pro unlocks the power tools such as network shares, cloud drives and the vault. Insider is optional, 0.99 a month, and Insider Lifetime is one payment of 19.99. Browsing, previews, copy and move with Undo, the trash and zip stay free.</p>
+    <p><a class="key filled" href="{PLAY}">Get it on Google Play</a></p>
+    <p>The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
+    <div class="keys">
+      <a class="key filled" href="guide.html">Read the guide</a>
+      <a class="key tonal" href="report.html">Report a bug or ask for a feature</a>
+    </div>
     <p><strong>Which version is this?</strong> The version on Google Play today is 1.59. This guide describes everything in 1.59, and everything in it is on Google Play. Versions 1.51 to 1.58 were tested first and reached Google Play together with 1.59.</p>
     <p><strong>New in 1.59:</strong> The Share sheet in the photo viewer keeps clear of the screen sides, like the other sheets. Back closes only the sheet, not the viewer.</p>
     <p><strong>New in 1.58:</strong> A USB stick that Samsung phones name SD Card now shows as USB when a USB storage device is plugged in. Photo viewer sheets keep clear of the screen sides, so a rounded corner no longer hides their frame.</p>
@@ -124,11 +155,6 @@ page("index.html", "Home", "The user guide for Fileglow. Fileglow is a private, 
     <p><strong>New in 1.7:</strong> Photos open in Fileglow. Pinch the photo to zoom. Swipe to move through the folder. One tap sends a photo to Pure Peek. The Details view has Name, Size, Modified and Kind. Tap a heading to sort. Grids come in three sizes. A pinch changes the size.</p>
     <p>Copy, move and zip keep running after you leave the app. The Wi-Fi transfer PIN is not in notifications. The app has its own fonts for Greek, Cyrillic, Vietnamese and more letters. Big folders open over Shizuku. Insider is an optional plan. Insider users get new features first.</p>
     <p><strong>Since 1.4.23:</strong> OneDrive (Pro) and RAR5 archives are added. The folder menu has Sort, grid or list, and hidden files at the top. Layouts are bigger on tablets and 4K. Copies out of archives and big folders are much faster. Zip bomb protection is added.</p>
-    <p>The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
-    <div class="keys">
-      <a class="key filled" href="guide.html">Read the guide</a>
-      <a class="key tonal" href="report.html">Report a bug or ask for a feature</a>
-    </div>
     <ul class="shots">
       <li>{shot("home.jpg", HOME_ALT, "Home", "Storage, kinds, recent and jumps.", lazy=False)}</li>
       <li>{shot("files.jpg", FILES_ALT, "Files", "Each folder shows a list or a grid.")}</li>
@@ -535,3 +561,6 @@ for _n, _label in (("privacy", "Legal"), ("terms", "Legal"), ("whitepaper", "Whi
 {_b}
     </div>
 """)
+
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>{SITE if n == "index.html" else SITE + n}</loc></url>\n' for n in PAGES_OUT) + '</urlset>\n'
+(D / "sitemap.xml").write_text(sm)
