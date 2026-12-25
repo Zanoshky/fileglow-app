@@ -439,7 +439,11 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
 
     <h2>Android/data is empty</h2>
     <p>Android keeps this folder closed to file managers.</p>
-    <ol><li>With Pro, install Shizuku. Start it. Allow Fileglow.</li><li>Open More in the folder. Choose App data with Shizuku. After a restart, start Shizuku again.</li></ol>
+    <ol><li>With Pro, open More in a folder and choose App data. Follow the steps. Turn on Developer options (Settings, About phone, tap Build number 7 times). Join a Wi-Fi network. Open Wireless debugging, tap Pair with code and type the six digits into the Fileglow notice.</li><li>If Notifications are off, allow them first. The code is typed into a notice.</li><li>After a restart, open App data again. On Android 10 and 11, run adb tcpip 5555 from a computer once after each restart.</li><li>If you use Shizuku or Shevery, start it and allow Fileglow instead.</li></ol>
+
+    <h2>Self check says Look at this</h2>
+    <p>Self check is in Settings, Help. Each row says Fine, Look at this or Note. A row that needs work opens the page where you put it right.</p>
+    <ol><li>All files access: allow it in the Android page that opens. Without it Fileglow cannot show your files.</li><li>Notifications: a copy or move still runs, but shows no progress when you leave the app. Allow notices if you want to see it.</li><li>App data: open App data from the More menu of a folder and follow the steps. With Shizuku, start Shizuku and allow Fileglow.</li><li>Folder mirrors: a mirror runs on Wi-Fi while the phone charges. Tap Mirror now to run one.</li><li>Tap Check again. To send the result with a bug report, tap Copy result.</li></ol>
 
     <h2>A mirror or Wi-Fi transfer stopped</h2>
     <p>Mirrors run on Wi-Fi while the phone charges. They run about every six hours. Wi-Fi transfer stops in three cases. It stops after 15 idle minutes. It stops after five wrong PINs. It stops when the phone leaves Wi-Fi.</p>
@@ -447,7 +451,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
 
     <h2>A drive is still listed after removing it</h2>
     <p>Drives that you saved before stay on the phone until you disconnect them.</p>
-    <ol><li>Open Settings, Pro, Network shares and cloud drives.</li><li>Tap the drive. Then tap Disconnect.</li></ol>
+    <ol><li>Open Settings, Pro, Shares and cloud.</li><li>Tap the drive. Then tap Disconnect.</li></ol>
 
     <h2>A USB stick or an SD card does not show</h2>
     <p>Fileglow lists the storage that Android mounts. A stick with a file system that Android does not read stays hidden. A phone with no OTG support cannot read a stick either.</p>
@@ -455,10 +459,10 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
 
     <h2>A film opens in another app</h2>
     <p>Videos and music open in the default app of the phone until you choose Fileglow's player.</p>
-    <ol><li>Open Settings, Home, files and trash. Under Opening files, tap Videos open in or Music opens in.</li><li>Pick Fileglow's player.</li></ol>
+    <ol><li>Open Settings, Opening files. Tap Videos open in or Music opens in.</li><li>Pick Fileglow's player.</li></ol>
 
     <h2>The sound stops when the screen goes off</h2>
-    <ol><li>Open Settings, Home, files and trash. Turn on Keep sound playing in the background.</li><li>Make sure that Android lets Fileglow show notices. The player goes on with a notice to pause or stop it.</li></ol>
+    <ol><li>Open Settings, Opening files. Turn on Background sound.</li><li>Make sure that Android lets Fileglow show notices. The player goes on with a notice to pause or stop it.</li></ol>
 
     <h2>Tag this or Folder group says Pro</h2>
     <p>Making a tag or a folder group is part of Pro. A tag or a group that you already made still opens.</p>
